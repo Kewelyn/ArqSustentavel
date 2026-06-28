@@ -1,7 +1,6 @@
 # ArqSustentavel
 <img width="1832" height="757" alt="InicioArq" src="https://github.com/user-attachments/assets/0a2b7e3b-8942-43be-8c0e-369ca098621d" />
 <img width="1842" height="317" alt="iniciotransição" src="https://github.com/user-attachments/assets/e1537002-1971-4612-b663-f2e8cfd010bf" />
-<img width="1895" height="421" alt="sobre" src="https://github.com/user-attachments/assets/3d9839a0-f700-46c4-bf05-972aaa913b48" />
 <img width="1842" height="667" alt="sobrenos" src="https://github.com/user-attachments/assets/e626ca26-7f07-4067-ba09-6ab61d9fcf90" />
 <img width="1836" height="652" alt="sobrenos2" src="https://github.com/user-attachments/assets/942d9cb7-4d8f-4efc-8d72-e61223b257eb" />
 <img width="1842" height="287" alt="portifolio" src="https://github.com/user-attachments/assets/0e72e090-731c-4224-8de2-7d6baa05b4ca" />
